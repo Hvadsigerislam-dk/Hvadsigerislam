@@ -2,7 +2,7 @@
 // Kræver miljøvariablerne ADMIN_PASSWORD og GITHUB_TOKEN (fine-grained token med Contents: read/write).
 import { createHash } from 'node:crypto';
 
-const REPO = process.env.GITHUB_REPO || 'Ismails99/hvadsigerislam';
+const REPO = process.env.GITHUB_REPO || 'Hvadsigerislam-dk/Hvadsigerislam';
 const BRANCH = process.env.GITHUB_BRANCH || 'main';
 const FILES = new Set(['index.html', 'om.html', 'kontakt.html']);
 
